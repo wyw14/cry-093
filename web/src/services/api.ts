@@ -1,0 +1,1 @@
+export async function listMatches(taskId: string) { const response = await fetch(`/api/v1/matches?task_id=${encodeURIComponent(taskId)}`); if (!response.ok) throw new Error('matches unavailable'); return response.json() }
